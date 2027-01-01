@@ -25,3 +25,4 @@ Models, pictures and sounds were changed and fitted to the game.
 - Sounds: Freesound, CC0: Jon285 (34708), vdublin (428150), IrishCinema (172951), euroblues (20062), 425044, SoundCollectah (109359), zerolagtime (214336), 420356, coolguy244e (267893), black_trillium (397236), 405112
 - Voices: Kokoro
 - Drawing: three.js, three-mesh-bvh (MIT)
+- Explosion sounds: Freesound, CC0: qubodup, plamdi1, ggctuk, Sandermotions, 29chaza
